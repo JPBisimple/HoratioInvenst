@@ -24040,5 +24040,150 @@
         "date": "2026-12-16"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "stocks": [
+      {
+        "name": "Carlsberg B",
+        "ticker": "CARL-B.CO",
+        "shares": 7,
+        "gak": 846.29,
+        "gak_dkk": 846.29,
+        "currency": "DKK",
+        "price": 1028.0,
+        "price_dkk": 1028.0,
+        "value_dkk": 7196.0,
+        "gain_dkk": 1271.97,
+        "gain_pct": 21.47,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Kongsberg Gruppen",
+        "ticker": "KOG.OL",
+        "shares": 25,
+        "gak": 175.38,
+        "gak_dkk": 110.49,
+        "currency": "NOK",
+        "price": 390.8,
+        "price_dkk": 269.57,
+        "value_dkk": 6739.25,
+        "gain_dkk": 3977.0,
+        "gain_pct": 143.98,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Kongsberg Maritime ASA",
+        "ticker": "KMAR.OL",
+        "shares": 25,
+        "gak": 55.38,
+        "gak_dkk": 34.89,
+        "currency": "NOK",
+        "price": 60.54,
+        "price_dkk": 41.76,
+        "value_dkk": 1044.0,
+        "gain_dkk": 171.75,
+        "gain_pct": 19.69,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Microsoft",
+        "ticker": "MSFT",
+        "shares": 1,
+        "gak": 418.3,
+        "gak_dkk": 2882.09,
+        "currency": "USD",
+        "price": 422.29,
+        "price_dkk": 2957.55,
+        "value_dkk": 2957.55,
+        "gain_dkk": 75.46,
+        "gain_pct": 2.62,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "NKT",
+        "ticker": "NKT.CO",
+        "shares": 12,
+        "gak": 528.83,
+        "gak_dkk": 528.83,
+        "currency": "DKK",
+        "price": 759.0,
+        "price_dkk": 759.0,
+        "value_dkk": 9108.0,
+        "gain_dkk": 2762.04,
+        "gain_pct": 43.52,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Novo Nordisk B",
+        "ticker": "NOVO-B.CO",
+        "shares": 17,
+        "gak": 457.77,
+        "gak_dkk": 457.77,
+        "currency": "DKK",
+        "price": 278.0,
+        "price_dkk": 278.0,
+        "value_dkk": 4726.0,
+        "gain_dkk": -3056.09,
+        "gain_pct": -39.27,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "NVIDIA",
+        "ticker": "NVDA",
+        "shares": 9,
+        "gak": 87.96,
+        "gak_dkk": 606.04,
+        "currency": "USD",
+        "price": 123.28,
+        "price_dkk": 863.4,
+        "value_dkk": 7770.6,
+        "gain_dkk": 2316.24,
+        "gain_pct": 42.47,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Rheinmetall",
+        "ticker": "RHM.DE",
+        "shares": 1,
+        "gak": 508.0,
+        "gak_dkk": 3784.6,
+        "currency": "EUR",
+        "price": 790.8,
+        "price_dkk": 5911.47,
+        "value_dkk": 5911.47,
+        "gain_dkk": 2126.87,
+        "gain_pct": 56.2,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Taiwan Semiconductor (TSMC ADR)",
+        "ticker": "TSM",
+        "shares": 6,
+        "gak": 130.46,
+        "gak_dkk": 898.87,
+        "currency": "USD",
+        "price": 333.4,
+        "price_dkk": 2335.0,
+        "value_dkk": 14010.0,
+        "gain_dkk": 8616.78,
+        "gain_pct": 159.77,
+        "date": "2026-12-17"
+      },
+      {
+        "name": "Vestas Wind Systems",
+        "ticker": "VWS.CO",
+        "shares": 70,
+        "gak": 105.52,
+        "gak_dkk": 105.52,
+        "currency": "DKK",
+        "price": 164.45,
+        "price_dkk": 164.45,
+        "value_dkk": 11511.5,
+        "gain_dkk": 4125.1,
+        "gain_pct": 55.85,
+        "date": "2026-12-17"
+      }
+    ]
   }
 ]
